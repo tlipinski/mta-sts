@@ -1,7 +1,3 @@
 version: STSv1
-mode: enforce
-mx: mxext1.mailbox.org
-mx: mxext2.mailbox.org
-mx: mxext3.mailbox.org
-mx: mxext4.mailbox.org
+mode: none
 max_age: 86400
